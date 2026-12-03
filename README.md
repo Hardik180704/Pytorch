@@ -1,0 +1,37 @@
+<p align="center">
+  <img src="https://pytorch.org/assets/images/pytorch-logo.png" alt="PyTorch Logo" width="350"/>
+</p>
+
+# PyTorch Learning Repository
+
+A collection of hands-on Jupyter notebooks covering the fundamentals of PyTorch — from tensor basics and autograd to building a complete training pipeline.
+
+## 📁 Repository Contents
+
+| File | Description |
+|------|-------------|
+| `01_tensors_in_pytorch.ipynb` | Introduction to tensors in PyTorch. Covers creating tensors, tensor shapes, data types, mathematical/element-wise operations, reduction operations, matrix multiplication, comparison operations, special functions, in-place operations, copying tensors, GPU operations, reshaping, and interop with NumPy. |
+| `02_pytorch_autograd.ipynb` | Introduction to PyTorch's automatic differentiation engine. Includes a neural network differentiation example, using `autograd` for computing gradients, clearing gradients, and disabling gradient tracking. |
+| `03_pytorch_training_pipeline.ipynb` | A complete end-to-end model training walkthrough. Covers train-test split, feature scaling, label encoding, converting NumPy arrays to PyTorch tensors, defining a model, key training parameters, running the training loop, and evaluation. |
+| `.gitignore` | Git ignore rules to keep the repository clean (e.g., checkpoints, cache files). |
+
+## 🛠️ Requirements
+
+- Python 3.x
+- PyTorch
+- Jupyter Notebook / JupyterLab
+- NumPy
+
+```bash
+pip install torch numpy jupyter
+```
+
+## 🚀 Getting Started
+
+```bash
+git clone <your-repo-url>
+cd Pytorch
+jupyter notebook
+```
+
+Then open any notebook in order (01 → 02 → 03) for a structured learning path.
