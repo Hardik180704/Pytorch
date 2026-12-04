@@ -15,6 +15,8 @@ A collection of hands-on Jupyter notebooks covering the fundamentals of PyTorch 
 | `03_pytorch_training_pipeline.ipynb` | A complete end-to-end model training walkthrough. Covers train-test split, feature scaling, label encoding, converting NumPy arrays to PyTorch tensors, defining a model, key training parameters, running the training loop, and evaluation. |
 | `04_pytorch_nn_module.ipynb` | Working with PyTorch's `nn.Module` — building both a simple straightforward neural network and a complex network with hidden layers. |
 | `05_pytorch_training_pipeline_with_nn_module.ipynb` | A full training pipeline using `nn.Module` — train-test split, scaling, label encoding, tensor conversion, model definition, key parameters, the training loop, and evaluation. |
+| `06_dataset_and_dataloader_demo.ipynb` | Demo of PyTorch's `Dataset` and `DataLoader` — creating a custom dataset class from tensors and loading data in shuffled mini-batches. |
+| `07_pytorch_training_pipeline_using_dataset_and_dataloader.ipynb` | A full training pipeline built on `Dataset` and `DataLoader` — train-test split, scaling, label encoding, tensor conversion, model definition, batched data loading, the training loop, and evaluation. |
 | `.gitignore` | Git ignore rules to keep the repository clean (e.g., checkpoints, cache files). |
 
 ## 🛠️ Requirements
@@ -36,4 +38,4 @@ cd Pytorch
 jupyter notebook
 ```
 
-Then open any notebook in order (01 → 05) for a structured learning path.
+Then open any notebook in order (01 → 07) for a structured learning path.
