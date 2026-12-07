@@ -24,17 +24,21 @@ A collection of hands-on Jupyter notebooks covering the fundamentals of PyTorch 
 | `12_cnn_fashion_mnist_pytorch_gpu.ipynb` | A CNN for Fashion-MNIST on GPU — convolutional feature extractor (Conv2d + BatchNorm + ReLU + MaxPool) with a classifier head, custom `Dataset`/`DataLoader`, training, and evaluation. |
 | `13_transfer_learning_fashion_mnist_pytorch_gpu.ipynb` | Transfer learning on Fashion-MNIST using a pretrained VGG16 — freezing the convolutional backbone, replacing the classifier, applying custom transforms, and fine-tuning on GPU. |
 | `14_pytorch_rnn_based_qa_system.ipynb` | A simple RNN-based question-answering system — text tokenization and vocab building, a `QADataset` with `DataLoader`, training a `SimpleRNN` model, and a `predict` helper for inference. |
+| `15_pytorch_lstm_based_next_word_predictor.ipynb` | An LSTM-based next-word predictor — text tokenization with NLTK, vocabulary building, padded training sequences, an `LSTMModel`, training on GPU, and text prediction. |
 | `.gitignore` | Git ignore rules to keep the repository clean (e.g., checkpoints, cache files). |
 
 ## 🛠️ Requirements
 
 - Python 3.x
-- PyTorch
+- PyTorch (+ torchvision)
 - Jupyter Notebook / JupyterLab
-- NumPy
+- NumPy, Pandas, Matplotlib
+- scikit-learn
+- NLTK
+- Optuna
 
 ```bash
-pip install torch numpy jupyter
+pip install torch torchvision numpy pandas matplotlib scikit-learn nltk optuna jupyter
 ```
 
 ## 🚀 Getting Started
@@ -45,4 +49,34 @@ cd Pytorch
 jupyter notebook
 ```
 
-Then open any notebook in order (01 → 14) for a structured learning path.
+Then open the notebooks in order (01 → 15) for a structured learning path.
+
+## 🗺️ Learning Roadmap
+
+The notebooks form a progressive learning path:
+
+1. **Foundations** (01–02) — Tensors and autograd
+2. **Model Building** (04, 06) — `nn.Module`, custom `Dataset` and `DataLoader`
+3. **Training Pipelines** (03, 05, 07) — From scratch → with `nn.Module` → with `DataLoader`
+4. **Real Project: Fashion-MNIST** (08–11) — ANN on CPU → GPU → optimized → hyperparameter-tuned with Optuna
+5. **Deep Learning Architectures** (12–15) — CNNs, transfer learning with VGG16, RNNs, and LSTMs
+
+## 📌 Status
+
+✅ **Completed** — This repository is finalized and covers a full beginner-to-intermediate PyTorch journey.
+
+---
+
+<div align="center">
+
+**⭐ Star this repo if it helped you learn PyTorch!**
+
+Made with ❤️ and PyTorch
+
+[![PyTorch](https://img.shields.io/badge/PyTorch-%23EE4C2C.svg?style=for-the-badge&logo=PyTorch&logoColor=white)](https://pytorch.org/)
+[![Python](https://img.shields.io/badge/python-3670A0?style=for-the-badge&logo=python&logoColor=ffdd54)]
+[![Jupyter](https://img.shields.io/badge/Jupyter-%23FA0F00.svg?style=for-the-badge&logo=jupyter&logoColor=white)]
+
+[⬆ Back to Top](#pytorch-learning-repository)
+
+</div>
