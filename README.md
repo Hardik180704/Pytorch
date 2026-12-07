@@ -23,6 +23,7 @@ A collection of hands-on Jupyter notebooks covering the fundamentals of PyTorch 
 | `11_ann_fashion_mnist_pytorch_gpu_optimized_optuna.ipynb` | Hyperparameter tuning of the Fashion-MNIST ANN with Optuna, done in two rounds — round 1 tunes only the number of hidden layers and neurons per layer, round 2 tunes all parameters (layers, neurons, learning rate, dropout, batch size, optimizer). |
 | `12_cnn_fashion_mnist_pytorch_gpu.ipynb` | A CNN for Fashion-MNIST on GPU — convolutional feature extractor (Conv2d + BatchNorm + ReLU + MaxPool) with a classifier head, custom `Dataset`/`DataLoader`, training, and evaluation. |
 | `13_transfer_learning_fashion_mnist_pytorch_gpu.ipynb` | Transfer learning on Fashion-MNIST using a pretrained VGG16 — freezing the convolutional backbone, replacing the classifier, applying custom transforms, and fine-tuning on GPU. |
+| `14_pytorch_rnn_based_qa_system.ipynb` | A simple RNN-based question-answering system — text tokenization and vocab building, a `QADataset` with `DataLoader`, training a `SimpleRNN` model, and a `predict` helper for inference. |
 | `.gitignore` | Git ignore rules to keep the repository clean (e.g., checkpoints, cache files). |
 
 ## 🛠️ Requirements
@@ -44,4 +45,4 @@ cd Pytorch
 jupyter notebook
 ```
 
-Then open any notebook in order (01 → 13) for a structured learning path.
+Then open any notebook in order (01 → 14) for a structured learning path.
