@@ -44,7 +44,7 @@ pip install torch torchvision numpy pandas matplotlib scikit-learn nltk optuna j
 ## 🚀 Getting Started
 
 ```bash
-git clone <your-repo-url>
+git clone https://github.com/Hardik180704/Pytorch.git
 cd Pytorch
 jupyter notebook
 ```
